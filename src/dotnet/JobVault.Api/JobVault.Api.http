@@ -1,0 +1,6 @@
+@JobVault.Api_HostAddress = http://localhost:5239
+
+GET {{JobVault.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
